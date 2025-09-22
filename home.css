@@ -1,0 +1,46 @@
+body{
+    background-image: url("https://i.pinimg.com/736x/58/60/3c/58603cec07bf8b4f4619f8566507f2fc.jpg");
+     background-repeat: no-repeat;
+     background-size: cover;
+     font-family: "Parisienne", cursive;
+     min-height: 100vh;
+     display: flex;
+     flex-direction: column;
+}
+.parisienne-regular {
+  font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-size: xx-large;
+  font-style: normal;
+}
+
+.parisienne-regular1 {
+  font-family: "Parisienne", cursive;
+  font-weight: 1000;
+  font-size: xx-large;
+  font-style: normal;
+}
+
+.container{
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+    background-color: rgba(234, 66, 66, 0.603);
+    
+}
+
+
+footer {
+  font-family: "Parisienne", cursive;
+    bottom: 0;
+    color: #130000;
+    height: 2em;
+    left: 0;
+   
+    font-size: small;
+    width:100%;
+}
+.text-center text-body-secondary{
+  color: #140101;
+  
+}

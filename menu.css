@@ -1,0 +1,39 @@
+body{
+    background-image: url("https://i.pinimg.com/736x/08/b0/47/08b047ea48927ddb5232daefff52a24a.jpg");
+     background-repeat: no-repeat;
+     background-size: cover;
+     font-family: "Parisienne", cursive;
+     min-height: 100vh;
+     display: flex;
+     flex-direction: column;
+}
+.parisienne-regular {
+  font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-size: xx-large;
+  font-style: normal;
+}
+.parisienne-regular1 {
+  font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-size: 72px;
+  font-style: normal;
+}
+
+
+.container{
+    align-items: center;
+    gap: 15px;
+    display: flex;
+    margin-left: 20px;
+    margin-right: 20px;
+    
+}
+
+.footer{
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+}

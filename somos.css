@@ -1,0 +1,23 @@
+
+body{
+    background-image: url("https://i.pinimg.com/736x/a9/24/66/a92466b4b9b14dff2764b50972e92468.jpg");
+     background-repeat: no-repeat;
+     background-size: cover;
+     font-family: "Parisienne", cursive;
+     min-height: 100vh;
+     display: flex;
+     flex-direction: column;
+}
+
+.parisienne-regular {
+  font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-size: xx-large;
+  font-style: normal;
+}
+.parisienne-regular1 {
+  font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-size: 72px;
+  font-style: normal;
+}
